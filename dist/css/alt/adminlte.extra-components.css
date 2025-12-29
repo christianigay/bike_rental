@@ -740,13 +740,13 @@
 }
 
 .direct-chat-primary .right > .direct-chat-text {
-  background-color: #007bff;
-  border-color: #007bff;
+  background-color: #0b743b;
+  border-color: #0b743b;
   color: #fff;
 }
 
 .direct-chat-primary .right > .direct-chat-text::after, .direct-chat-primary .right > .direct-chat-text::before {
-  border-left-color: #007bff;
+  border-left-color: #0b743b;
 }
 
 .direct-chat-secondary .right > .direct-chat-text {
@@ -830,13 +830,13 @@
 }
 
 .direct-chat-navy .right > .direct-chat-text {
-  background-color: #001f3f;
-  border-color: #001f3f;
+  background-color: #28a753;
+  border-color: #28a753;
   color: #fff;
 }
 
 .direct-chat-navy .right > .direct-chat-text::after, .direct-chat-navy .right > .direct-chat-text::before {
-  border-left-color: #001f3f;
+  border-left-color: #28a753;
 }
 
 .direct-chat-olive .right > .direct-chat-text {
@@ -880,13 +880,13 @@
 }
 
 .direct-chat-blue .right > .direct-chat-text {
-  background-color: #007bff;
-  border-color: #007bff;
+  background-color: #0b743b;
+  border-color: #0b743b;
   color: #fff;
 }
 
 .direct-chat-blue .right > .direct-chat-text::after, .direct-chat-blue .right > .direct-chat-text::before {
-  border-left-color: #007bff;
+  border-left-color: #0b743b;
 }
 
 .direct-chat-indigo .right > .direct-chat-text {

@@ -211,7 +211,7 @@
 }
 
 .select2-container--default .select2-results__option--highlighted {
-  background-color: #007bff;
+  background-color: #0b743b;
   color: #fff;
 }
 
@@ -249,7 +249,7 @@
 }
 
 .select2-container--default .select2-selection--multiple .select2-selection__choice {
-  background-color: #007bff;
+  background-color: #0b743b;
   border-color: #006fe6;
   color: #fff;
   padding: 0 10px;
@@ -365,7 +365,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 
 .select2-container--default .select2-primary .select2-results__option--highlighted,
 .select2-primary .select2-container--default .select2-results__option--highlighted {
-  background-color: #007bff;
+  background-color: #0b743b;
   color: #fff;
 }
 
@@ -383,7 +383,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 
 .select2-container--default .select2-primary .select2-selection--multiple .select2-selection__choice,
 .select2-primary .select2-container--default .select2-selection--multiple .select2-selection__choice {
-  background-color: #007bff;
+  background-color: #0b743b;
   border-color: #006fe6;
   color: #fff;
 }
@@ -878,7 +878,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 
 .select2-container--default .select2-navy .select2-results__option--highlighted,
 .select2-navy .select2-container--default .select2-results__option--highlighted {
-  background-color: #001f3f;
+  background-color: #28a753;
   color: #fff;
 }
 
@@ -896,7 +896,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 
 .select2-container--default .select2-navy .select2-selection--multiple .select2-selection__choice,
 .select2-navy .select2-container--default .select2-selection--multiple .select2-selection__choice {
-  background-color: #001f3f;
+  background-color: #28a753;
   border-color: #001226;
   color: #fff;
 }
@@ -1163,7 +1163,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 
 .select2-container--default .select2-blue .select2-results__option--highlighted,
 .select2-blue .select2-container--default .select2-results__option--highlighted {
-  background-color: #007bff;
+  background-color: #0b743b;
   color: #fff;
 }
 
@@ -1181,7 +1181,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 
 .select2-container--default .select2-blue .select2-selection--multiple .select2-selection__choice,
 .select2-blue .select2-container--default .select2-selection--multiple .select2-selection__choice {
-  background-color: #007bff;
+  background-color: #0b743b;
   border-color: #006fe6;
   color: #fff;
 }
@@ -1943,7 +1943,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .slider-primary .slider .slider-selection {
-  background: #007bff;
+  background: #0b743b;
 }
 
 .slider-secondary .slider .slider-selection {
@@ -1979,7 +1979,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .slider-navy .slider .slider-selection {
-  background: #001f3f;
+  background: #28a753;
 }
 
 .slider-olive .slider .slider-selection {
@@ -1999,7 +1999,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .slider-blue .slider .slider-selection {
-  background: #007bff;
+  background: #0b743b;
 }
 
 .slider-indigo .slider .slider-selection {
@@ -2057,18 +2057,18 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 
 .icheck-primary > input:first-child:not(:checked):not(:disabled):hover + label::before,
 .icheck-primary > input:first-child:not(:checked):not(:disabled):hover + input[type="hidden"] + label::before {
-  border-color: #007bff;
+  border-color: #0b743b;
 }
 
 .icheck-primary > input:first-child:not(:checked):not(:disabled):focus + label::before,
 .icheck-primary > input:first-child:not(:checked):not(:disabled):focus + input[type="hidden"] + label::before {
-  border-color: #007bff;
+  border-color: #0b743b;
 }
 
 .icheck-primary > input:first-child:checked + label::before,
 .icheck-primary > input:first-child:checked + input[type="hidden"] + label::before {
-  background-color: #007bff;
-  border-color: #007bff;
+  background-color: #0b743b;
+  border-color: #0b743b;
 }
 
 .icheck-secondary > input:first-child:not(:checked):not(:disabled):hover + label::before,
@@ -2201,18 +2201,18 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 
 .icheck-navy > input:first-child:not(:checked):not(:disabled):hover + label::before,
 .icheck-navy > input:first-child:not(:checked):not(:disabled):hover + input[type="hidden"] + label::before {
-  border-color: #001f3f;
+  border-color: #28a753;
 }
 
 .icheck-navy > input:first-child:not(:checked):not(:disabled):focus + label::before,
 .icheck-navy > input:first-child:not(:checked):not(:disabled):focus + input[type="hidden"] + label::before {
-  border-color: #001f3f;
+  border-color: #28a753;
 }
 
 .icheck-navy > input:first-child:checked + label::before,
 .icheck-navy > input:first-child:checked + input[type="hidden"] + label::before {
-  background-color: #001f3f;
-  border-color: #001f3f;
+  background-color: #28a753;
+  border-color: #28a753;
 }
 
 .icheck-olive > input:first-child:not(:checked):not(:disabled):hover + label::before,
@@ -2281,18 +2281,18 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 
 .icheck-blue > input:first-child:not(:checked):not(:disabled):hover + label::before,
 .icheck-blue > input:first-child:not(:checked):not(:disabled):hover + input[type="hidden"] + label::before {
-  border-color: #007bff;
+  border-color: #0b743b;
 }
 
 .icheck-blue > input:first-child:not(:checked):not(:disabled):focus + label::before,
 .icheck-blue > input:first-child:not(:checked):not(:disabled):focus + input[type="hidden"] + label::before {
-  border-color: #007bff;
+  border-color: #0b743b;
 }
 
 .icheck-blue > input:first-child:checked + label::before,
 .icheck-blue > input:first-child:checked + input[type="hidden"] + label::before {
-  background-color: #007bff;
-  border-color: #007bff;
+  background-color: #0b743b;
+  border-color: #0b743b;
 }
 
 .icheck-indigo > input:first-child:not(:checked):not(:disabled):hover + label::before,
@@ -2632,7 +2632,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 #toast-container .toast {
-  background-color: #007bff;
+  background-color: #0b743b;
 }
 
 #toast-container .toast-success {
@@ -2669,7 +2669,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-primary .pace .pace-progress {
-  background: #007bff;
+  background: #0b743b;
 }
 
 .pace-barber-shop-primary .pace {
@@ -2677,7 +2677,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-barber-shop-primary .pace .pace-progress {
-  background: #007bff;
+  background: #0b743b;
 }
 
 .pace-barber-shop-primary .pace .pace-activity {
@@ -2689,7 +2689,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-bounce-primary .pace .pace-activity {
-  background: #007bff;
+  background: #0b743b;
 }
 
 .pace-center-atom-primary .pace-progress {
@@ -2698,7 +2698,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-center-atom-primary .pace-progress::before {
-  background: #007bff;
+  background: #0b743b;
   color: #fff;
   font-size: .8rem;
   line-height: .7rem;
@@ -2706,11 +2706,11 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-center-atom-primary .pace-activity {
-  border-color: #007bff;
+  border-color: #0b743b;
 }
 
 .pace-center-atom-primary .pace-activity::after, .pace-center-atom-primary .pace-activity::before {
-  border-color: #007bff;
+  border-color: #0b743b;
 }
 
 .pace-center-circle-primary .pace .pace-progress {
@@ -2719,28 +2719,28 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-center-radar-primary .pace .pace-activity {
-  border-color: #007bff transparent transparent;
+  border-color: #0b743b transparent transparent;
 }
 
 .pace-center-radar-primary .pace .pace-activity::before {
-  border-color: #007bff transparent transparent;
+  border-color: #0b743b transparent transparent;
 }
 
 .pace-center-simple-primary .pace {
   background: #fff;
-  border-color: #007bff;
+  border-color: #0b743b;
 }
 
 .pace-center-simple-primary .pace .pace-progress {
-  background: #007bff;
+  background: #0b743b;
 }
 
 .pace-material-primary .pace {
-  color: #007bff;
+  color: #0b743b;
 }
 
 .pace-corner-indicator-primary .pace .pace-activity {
-  background: #007bff;
+  background: #0b743b;
 }
 
 .pace-corner-indicator-primary .pace .pace-activity::after,
@@ -2763,31 +2763,31 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-flash-primary .pace .pace-progress {
-  background: #007bff;
+  background: #0b743b;
 }
 
 .pace-flash-primary .pace .pace-progress-inner {
-  box-shadow: 0 0 10px #007bff, 0 0 5px #007bff;
+  box-shadow: 0 0 10px #0b743b, 0 0 5px #0b743b;
 }
 
 .pace-flash-primary .pace .pace-activity {
-  border-top-color: #007bff;
-  border-left-color: #007bff;
+  border-top-color: #0b743b;
+  border-left-color: #0b743b;
 }
 
 .pace-loading-bar-primary .pace .pace-progress {
-  background: #007bff;
-  color: #007bff;
+  background: #0b743b;
+  color: #0b743b;
   box-shadow: 120px 0 #fff, 240px 0 #fff;
 }
 
 .pace-loading-bar-primary .pace .pace-activity {
-  box-shadow: inset 0 0 0 2px #007bff, inset 0 0 0 7px #fff;
+  box-shadow: inset 0 0 0 2px #0b743b, inset 0 0 0 7px #fff;
 }
 
 .pace-mac-osx-primary .pace .pace-progress {
-  background-color: #007bff;
-  box-shadow: inset -1px 0 #007bff, inset 0 -1px #007bff, inset 0 2px rgba(255, 255, 255, 0.5), inset 0 6px rgba(255, 255, 255, 0.3);
+  background-color: #0b743b;
+  box-shadow: inset -1px 0 #0b743b, inset 0 -1px #0b743b, inset 0 2px rgba(255, 255, 255, 0.5), inset 0 6px rgba(255, 255, 255, 0.3);
 }
 
 .pace-mac-osx-primary .pace .pace-activity {
@@ -2796,7 +2796,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-progress-color-primary .pace-progress {
-  color: #007bff;
+  color: #0b743b;
 }
 
 .pace-secondary .pace .pace-progress {
@@ -3848,7 +3848,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-navy .pace .pace-progress {
-  background: #001f3f;
+  background: #28a753;
 }
 
 .pace-barber-shop-navy .pace {
@@ -3856,7 +3856,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-barber-shop-navy .pace .pace-progress {
-  background: #001f3f;
+  background: #28a753;
 }
 
 .pace-barber-shop-navy .pace .pace-activity {
@@ -3868,7 +3868,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-bounce-navy .pace .pace-activity {
-  background: #001f3f;
+  background: #28a753;
 }
 
 .pace-center-atom-navy .pace-progress {
@@ -3877,7 +3877,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-center-atom-navy .pace-progress::before {
-  background: #001f3f;
+  background: #28a753;
   color: #fff;
   font-size: .8rem;
   line-height: .7rem;
@@ -3885,11 +3885,11 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-center-atom-navy .pace-activity {
-  border-color: #001f3f;
+  border-color: #28a753;
 }
 
 .pace-center-atom-navy .pace-activity::after, .pace-center-atom-navy .pace-activity::before {
-  border-color: #001f3f;
+  border-color: #28a753;
 }
 
 .pace-center-circle-navy .pace .pace-progress {
@@ -3898,28 +3898,28 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-center-radar-navy .pace .pace-activity {
-  border-color: #001f3f transparent transparent;
+  border-color: #28a753 transparent transparent;
 }
 
 .pace-center-radar-navy .pace .pace-activity::before {
-  border-color: #001f3f transparent transparent;
+  border-color: #28a753 transparent transparent;
 }
 
 .pace-center-simple-navy .pace {
   background: #fff;
-  border-color: #001f3f;
+  border-color: #28a753;
 }
 
 .pace-center-simple-navy .pace .pace-progress {
-  background: #001f3f;
+  background: #28a753;
 }
 
 .pace-material-navy .pace {
-  color: #001f3f;
+  color: #28a753;
 }
 
 .pace-corner-indicator-navy .pace .pace-activity {
-  background: #001f3f;
+  background: #28a753;
 }
 
 .pace-corner-indicator-navy .pace .pace-activity::after,
@@ -3942,31 +3942,31 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-flash-navy .pace .pace-progress {
-  background: #001f3f;
+  background: #28a753;
 }
 
 .pace-flash-navy .pace .pace-progress-inner {
-  box-shadow: 0 0 10px #001f3f, 0 0 5px #001f3f;
+  box-shadow: 0 0 10px #28a753, 0 0 5px #28a753;
 }
 
 .pace-flash-navy .pace .pace-activity {
-  border-top-color: #001f3f;
-  border-left-color: #001f3f;
+  border-top-color: #28a753;
+  border-left-color: #28a753;
 }
 
 .pace-loading-bar-navy .pace .pace-progress {
-  background: #001f3f;
-  color: #001f3f;
+  background: #28a753;
+  color: #28a753;
   box-shadow: 120px 0 #fff, 240px 0 #fff;
 }
 
 .pace-loading-bar-navy .pace .pace-activity {
-  box-shadow: inset 0 0 0 2px #001f3f, inset 0 0 0 7px #fff;
+  box-shadow: inset 0 0 0 2px #28a753, inset 0 0 0 7px #fff;
 }
 
 .pace-mac-osx-navy .pace .pace-progress {
-  background-color: #001f3f;
-  box-shadow: inset -1px 0 #001f3f, inset 0 -1px #001f3f, inset 0 2px rgba(255, 255, 255, 0.5), inset 0 6px rgba(255, 255, 255, 0.3);
+  background-color: #28a753;
+  box-shadow: inset -1px 0 #28a753, inset 0 -1px #28a753, inset 0 2px rgba(255, 255, 255, 0.5), inset 0 6px rgba(255, 255, 255, 0.3);
 }
 
 .pace-mac-osx-navy .pace .pace-activity {
@@ -3975,7 +3975,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-progress-color-navy .pace-progress {
-  color: #001f3f;
+  color: #28a753;
 }
 
 .pace-olive .pace .pace-progress {
@@ -4503,7 +4503,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-blue .pace .pace-progress {
-  background: #007bff;
+  background: #0b743b;
 }
 
 .pace-barber-shop-blue .pace {
@@ -4511,7 +4511,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-barber-shop-blue .pace .pace-progress {
-  background: #007bff;
+  background: #0b743b;
 }
 
 .pace-barber-shop-blue .pace .pace-activity {
@@ -4523,7 +4523,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-bounce-blue .pace .pace-activity {
-  background: #007bff;
+  background: #0b743b;
 }
 
 .pace-center-atom-blue .pace-progress {
@@ -4532,7 +4532,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-center-atom-blue .pace-progress::before {
-  background: #007bff;
+  background: #0b743b;
   color: #fff;
   font-size: .8rem;
   line-height: .7rem;
@@ -4540,11 +4540,11 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-center-atom-blue .pace-activity {
-  border-color: #007bff;
+  border-color: #0b743b;
 }
 
 .pace-center-atom-blue .pace-activity::after, .pace-center-atom-blue .pace-activity::before {
-  border-color: #007bff;
+  border-color: #0b743b;
 }
 
 .pace-center-circle-blue .pace .pace-progress {
@@ -4553,28 +4553,28 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-center-radar-blue .pace .pace-activity {
-  border-color: #007bff transparent transparent;
+  border-color: #0b743b transparent transparent;
 }
 
 .pace-center-radar-blue .pace .pace-activity::before {
-  border-color: #007bff transparent transparent;
+  border-color: #0b743b transparent transparent;
 }
 
 .pace-center-simple-blue .pace {
   background: #fff;
-  border-color: #007bff;
+  border-color: #0b743b;
 }
 
 .pace-center-simple-blue .pace .pace-progress {
-  background: #007bff;
+  background: #0b743b;
 }
 
 .pace-material-blue .pace {
-  color: #007bff;
+  color: #0b743b;
 }
 
 .pace-corner-indicator-blue .pace .pace-activity {
-  background: #007bff;
+  background: #0b743b;
 }
 
 .pace-corner-indicator-blue .pace .pace-activity::after,
@@ -4597,31 +4597,31 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-flash-blue .pace .pace-progress {
-  background: #007bff;
+  background: #0b743b;
 }
 
 .pace-flash-blue .pace .pace-progress-inner {
-  box-shadow: 0 0 10px #007bff, 0 0 5px #007bff;
+  box-shadow: 0 0 10px #0b743b, 0 0 5px #0b743b;
 }
 
 .pace-flash-blue .pace .pace-activity {
-  border-top-color: #007bff;
-  border-left-color: #007bff;
+  border-top-color: #0b743b;
+  border-left-color: #0b743b;
 }
 
 .pace-loading-bar-blue .pace .pace-progress {
-  background: #007bff;
-  color: #007bff;
+  background: #0b743b;
+  color: #0b743b;
   box-shadow: 120px 0 #fff, 240px 0 #fff;
 }
 
 .pace-loading-bar-blue .pace .pace-activity {
-  box-shadow: inset 0 0 0 2px #007bff, inset 0 0 0 7px #fff;
+  box-shadow: inset 0 0 0 2px #0b743b, inset 0 0 0 7px #fff;
 }
 
 .pace-mac-osx-blue .pace .pace-progress {
-  background-color: #007bff;
-  box-shadow: inset -1px 0 #007bff, inset 0 -1px #007bff, inset 0 2px rgba(255, 255, 255, 0.5), inset 0 6px rgba(255, 255, 255, 0.3);
+  background-color: #0b743b;
+  box-shadow: inset -1px 0 #0b743b, inset 0 -1px #0b743b, inset 0 2px rgba(255, 255, 255, 0.5), inset 0 6px rgba(255, 255, 255, 0.3);
 }
 
 .pace-mac-osx-blue .pace .pace-activity {
@@ -4630,7 +4630,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 }
 
 .pace-progress-color-blue .pace-progress {
-  color: #007bff;
+  color: #0b743b;
 }
 
 .pace-indigo .pace .pace-progress {
@@ -6270,7 +6270,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 
 .bootstrap-switch .bootstrap-switch-handle-on.bootstrap-switch-primary,
 .bootstrap-switch .bootstrap-switch-handle-off.bootstrap-switch-primary {
-  background: #007bff;
+  background: #0b743b;
   color: #fff;
 }
 
@@ -6324,7 +6324,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 
 .bootstrap-switch .bootstrap-switch-handle-on.bootstrap-switch-navy,
 .bootstrap-switch .bootstrap-switch-handle-off.bootstrap-switch-navy {
-  background: #001f3f;
+  background: #28a753;
   color: #fff;
 }
 
@@ -6354,7 +6354,7 @@ select.form-control-sm ~ .select2-container--default .select2-selection--multipl
 
 .bootstrap-switch .bootstrap-switch-handle-on.bootstrap-switch-blue,
 .bootstrap-switch .bootstrap-switch-handle-off.bootstrap-switch-blue {
-  background: #007bff;
+  background: #0b743b;
   color: #fff;
 }
 
